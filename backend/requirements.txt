@@ -1,0 +1,32 @@
+
+# FastAPI
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Environment variables
+python-dotenv
+
+# Authentication and validation
+PyJWT
+bcrypt
+pydantic
+
+# Database
+mysql-connector-python
+
+# Kafka
+kafka-python
+
+# LangChain and RAG
+langchain
+langchain-community
+langchain-google-genai
+langchain-qdrant
+langchain-text-splitters
+
+# PDF processing
+pypdf
+
+# Vector database
+qdrant-client
